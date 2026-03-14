@@ -19,7 +19,7 @@ I also used **uv** for dependency management to ensure **fast, reproducible envi
 • Predict the next glucose value using a rolling window model
 • Generate a glucose dashboard plot
 
-The data must be uploaded to test the API. `temp_cgm.csv` and `temp_cgm.csv` can be used as the test data.
+The data must be uploaded to test the API. `temp_cgm.csv` and `temp_insulin.csv` can be used as the test data.
 
 ---
 
