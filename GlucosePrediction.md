@@ -1,5 +1,3 @@
-Good point — since you’re using **uv** instead of pip, the LinkedIn instructions should reflect that. Here is a **corrected and cleaner post** with `uv` usage.
-
 🚀 **FastAPI CGM + Insulin Analysis API (with uv for reproducible environments)**
 
 I recently built a backend service using **FastAPI** that analyzes **Continuous Glucose Monitoring (CGM)** data together with insulin dosing events.
@@ -9,7 +7,7 @@ The API can detect glucose alerts, predict near-term glucose values, and generat
 I also used **uv** for dependency management to ensure **fast, reproducible environments**, which simplifies local development and container builds.
 
 🔗 **GitHub Repository**
-[https://github.com/bhavinmoriya/diabetes-app](https://github.com/bhavinmoriya/diabetes-app)
+[https://github.com/bhavinmoriya/FastAPIAPPS](https://github.com/bhavinmoriya/FastAPIAPPS)
 
 ---
 
@@ -21,7 +19,7 @@ I also used **uv** for dependency management to ensure **fast, reproducible envi
 • Predict the next glucose value using a rolling window model
 • Generate a glucose dashboard plot
 
-If no data is uploaded, the API automatically **generates simulated CGM data**, so the endpoints can still be tested.
+The data must be uploaded to test the API. `temp_cgm.csv` and `temp_cgm.csv` can be used as the test data.
 
 ---
 
@@ -30,8 +28,8 @@ If no data is uploaded, the API automatically **generates simulated CGM data**, 
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/bhavinmoriya/diabetes-app.git
-cd diabetes-app
+git clone https://github.com/bhavinmoriya/FastAPIAPPS.git
+cd FastAPIAPPS
 ```
 
 ### 2️⃣ Install dependencies using uv
@@ -43,7 +41,7 @@ uv sync
 ### 3️⃣ Start the server
 
 ```bash
-uv run uvicorn main:app --reload
+uv run uvicorn GlucosePrediction:app --reload
 ```
 
 Server will start at:
@@ -119,4 +117,3 @@ Feedback and contributions are welcome.
 
 #FastAPI #Python #HealthTech #DataEngineering #APIs #OpenSource
 
-Small LinkedIn tip: posts with **clear “How to run” instructions + GitHub link** often get **much higher engagement from engineers** because they can try the project immediately.
